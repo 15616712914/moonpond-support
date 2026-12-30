@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moonpond: Lotus Logic — Support</title>
+  <meta name="description" content="Support for Moonpond: Lotus Logic, a calm offline lotus logic puzzle for iPhone.">
+  <style>
+    :root {
+      --ink: #091a30;
+      --night: #0f2a47;
+      --pond: #0d4a4d;
+      --teal: #2fb8a6;
+      --peach: #f7b7a8;
+      --petal: #ffd9cc;
+      --mist: #dceaf1;
+      --muted: #a9c4d4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--mist);
+      background:
+        radial-gradient(circle at 82% 12%, rgba(247, 183, 168, 0.22), transparent 32%),
+        radial-gradient(circle at 12% 88%, rgba(47, 184, 166, 0.25), transparent 36%),
+        linear-gradient(160deg, var(--ink) 0%, var(--night) 48%, var(--pond) 100%);
+      min-height: 100vh;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 24px 72px;
+    }
+    header { margin-bottom: 40px; }
+    .eyebrow {
+      color: var(--peach);
+      font-size: 0.8rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin: 0 0 10px;
+    }
+    h1 {
+      font-size: clamp(2rem, 5vw, 2.8rem);
+      line-height: 1.15;
+      margin: 0 0 14px;
+      color: #ffffff;
+    }
+    .lede {
+      font-size: 1.08rem;
+      color: var(--mist);
+      margin: 0;
+      max-width: 58ch;
+    }
+    .card {
+      background: rgba(9, 26, 48, 0.62);
+      border: 1px solid rgba(255, 217, 204, 0.18);
+      border-radius: 18px;
+      padding: 26px 28px;
+      margin-top: 20px;
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.22);
+    }
+    h2 {
+      font-size: 1.2rem;
+      margin: 0 0 12px;
+      color: var(--petal);
+    }
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+    a {
+      color: var(--teal);
+      text-underline-offset: 3px;
+    }
+    a:hover { color: var(--petal); }
+    .button {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 11px 18px;
+      border-radius: 999px;
+      background: var(--peach);
+      color: var(--ink);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .button:hover { background: var(--petal); color: var(--ink); }
+    ul { margin: 0; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    footer {
+      margin-top: 36px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--mist); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Moonpond · Lotus Logic</p>
+      <h1>Support</h1>
+      <p class="lede">A calm lotus logic puzzle for iPhone. Find help below, or open an issue and we will get back to you.</p>
+    </header>
+
+    <section class="card" aria-labelledby="contact">
+      <h2 id="contact">Contact support</h2>
+      <p>Questions, bug reports, or feedback are welcome through our public issue tracker. No account or sign-in is needed to read it.</p>
+      <p><a class="button" href="https://github.com/15616712914/moonpond-support/issues">Open a support issue</a></p>
+    </section>
+
+    <section class="card" aria-labelledby="basics">
+      <h2 id="basics">Game basics</h2>
+      <ul>
+        <li><strong>How do I play?</strong> Tap a lotus to toggle it and its orthogonal neighbors — up, down, left, and right. Bloom every lotus on the pond to solve the level.</li>
+        <li><strong>What is included?</strong> 60 distinct levels, a fresh Daily Puzzle, hints, and undo.</li>
+        <li><strong>Can I play offline?</strong> Yes. The whole game works without an internet connection.</li>
+        <li><strong>Do I need an account?</strong> No. There is no login, no ads, and no in-app purchases.</li>
+        <li><strong>Where is my progress saved?</strong> Only on your device. No data is collected or sent anywhere. See the <a href="privacy.html">Privacy Policy</a>.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="trouble">
+      <h2 id="trouble">Troubleshooting</h2>
+      <ul>
+        <li><strong>Progress looks reset:</strong> Progress is stored locally on your iPhone. Removing the app also removes its saved progress.</li>
+        <li><strong>Daily Puzzle did not refresh:</strong> Make sure the date and time on your device are set automatically, then reopen the app.</li>
+        <li><strong>Something else went wrong:</strong> Include your iPhone model, iOS version, and a short description of the issue in your support request.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Moonpond: Lotus Logic · <a href="https://github.com/15616712914/moonpond-support/issues">Support</a> · <a href="privacy.html">Privacy Policy</a></p>
+    </footer>
+  </main>
+</body>
+</html>
